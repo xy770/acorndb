@@ -115,3 +115,11 @@ SELECT id, name FROM user WHERE math < 60;
 -- 查询数学不及格的学生并按分数降序排列
 SELECT id, name, math FROM user WHERE math < 60 ORDER BY math DESC;
 ```
+
+## 作者
+
+| 姓名 | 学号 |
+| :--- | :--- |
+| Mao | 26039100151 |
+| xy770 | 26030180001 |
+| MiKasazx | 26009300076 |
